@@ -123,10 +123,10 @@ define("TIME_ZONE","");
 define("FEEDCREATOR_VERSION", "FeedCreator bitweaver 5 repackage");
 
 /**
- * @package rss
  * FeedCreator is the abstract base implementation for concrete
  * implementations that implement a specific format of syndication.
  *
+ * @package rss
  * @abstract
  * @author Kai Blankenhorn <kaib@bitfolge.de>
  * @since 1.4
@@ -435,9 +435,9 @@ class FeedCreator extends HtmlDescribable {
 }
 
 /**
- * @package rss
  * RSSCreator10 is a FeedCreator that implements RDF Site Summary (RSS) 1.0.
  *
+ * @package rss
  * @see http://www.purl.org/rss/1.0/
  * @since 1.3
  * @author Kai Blankenhorn <kaib@bitfolge.de>
@@ -514,9 +514,9 @@ class RSSCreator10 extends FeedCreator {
 }
 
 /**
- * @package rss
  * RSSCreator091 is a FeedCreator that implements RSS 0.91 Spec, revision 3.
  *
+ * @package rss
  * @see http://my.netscape.com/publish/formats/rss-spec-0.91.html
  * @since 1.3
  * @author Kai Blankenhorn <kaib@bitfolge.de>
@@ -716,9 +716,9 @@ class RSSCreator091 extends FeedCreator {
 }
 
 /**
- * @package rss
  * RSSCreator20 is a FeedCreator that implements RDF Site Summary (RSS) 2.0.
  *
+ * @package rss
  * @see http://backend.userland.com/rss
  * @since 1.3
  * @author Kai Blankenhorn <kaib@bitfolge.de>
@@ -733,10 +733,10 @@ class RSSCreator20 extends RSSCreator091 {
 }
 
 /**
- * @package rss
  * PIECreator01 is a FeedCreator that implements the emerging PIE specification,
  * as in http://intertwingly.net/wiki/pie/Syntax.
  *
+ * @package rss
  * @deprecated
  * @since 1.3
  * @author Scott Reynen <scott@randomchaos.com> and Kai Blankenhorn <kaib@bitfolge.de>
@@ -930,7 +930,6 @@ class PIECreator01 extends FeedCreator {
 }
 
 /**
- * @package rss
  * AtomCreator03 is a FeedCreator that implements the atom specification,
  * as in http://www.intertwingly.net/wiki/pie/FrontPage.
  * Please note that just by using AtomCreator03 you won't automatically
@@ -942,6 +941,7 @@ class PIECreator01 extends FeedCreator {
  * other link content types than text/html. Some of them may be created with
  * AtomCreator03::additionalElements.
  *
+ * @package rss
  * @see FeedCreator#additionalElements
  * @since 1.6
  * @author Kai Blankenhorn <kaib@bitfolge.de>, Scott Reynen <scott@randomchaos.com>
@@ -1009,10 +1009,10 @@ class AtomCreator03 extends FeedCreator {
 }
 
 /**
- * @package rss
  * MBOXCreator is a FeedCreator that implements the mbox format
  * as described in http://www.qmail.org/man/man5/mbox.html
  *
+ * @package rss
  * @since 1.3
  * @author Kai Blankenhorn <kaib@bitfolge.de>
  */
@@ -1092,9 +1092,9 @@ class MBOXCreator extends FeedCreator {
 }
 
 /**
- * @package rss
  * OPMLCreator is a FeedCreator that implements OPML 1.0.
  *
+ * @package rss
  * @see http://opml.scripting.com/spec
  * @author Dirk Clemens, Kai Blankenhorn
  * @since 1.5

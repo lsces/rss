@@ -2,9 +2,10 @@
 namespace Bitweaver\Rss;
 
 /**
- * @package rss
  * FeedDate is an internal class that stores a date for a feed or feed item.
  * Usually, you won't need to use this.
+ *
+ * @package rss
  */
 class FeedDate {
 	public $unix;

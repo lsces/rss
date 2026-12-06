@@ -2,12 +2,12 @@
 namespace Bitweaver\Rss;
 
 /**
- * @package rss
  * UniversalFeedCreator lets you choose during runtime which
  * format to build.
  * For general usage of a feed class, see the FeedCreator class
  * below or the example above.
  *
+ * @package rss
  * @since 1.3
  * @author Kai Blankenhorn <kaib@bitfolge.de>
  */

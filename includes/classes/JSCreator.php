@@ -2,10 +2,10 @@
 namespace Bitweaver\Rss;
 
 /**
- * @package rss
  * JSCreator is a class that writes a js file to a specific
  * location, overriding the createFeed method of the parent HtmlCreator.
  *
+ * @package rss
  * @author Pascal Van Hecke
  */
 class JSCreator extends HtmlCreator {

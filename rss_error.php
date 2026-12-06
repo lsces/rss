@@ -3,13 +3,13 @@
 use Bitweaver\RSS\FeedItem;
 use Bitweaver\KernelTools;
 /**
- * @version $Header$
- * @package rss
- * @subpackage functions
- *
  * display an error message when there's something wrong.
  * default $message is:
  * "You don't have permission to view this syndication feed."
+ *
+ * @version $Header$
+ * @package rss
+ * @subpackage functions
  */
 
 $item = new FeedItem();

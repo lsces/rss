@@ -2,9 +2,9 @@
 namespace Bitweaver\Rss;
 
 /**
- * @package rss
  * A FeedItem is a part of a FeedCreator feed.
  *
+ * @package rss
  * @author Kai Blankenhorn <kaib@bitfolge.de>
  * @since 1.3
  */
@@ -89,8 +89,9 @@ class EnclosureItem extends HtmlDescribable {
 }
 
 /**
- * @package rss
  * An FeedImage may be added to a FeedCreator feed.
+ *
+ * @package rss
  * @author Kai Blankenhorn <kaib@bitfolge.de>
  * @since 1.3
  */

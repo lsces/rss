@@ -4,9 +4,6 @@ namespace Bitweaver\Rss;
 use Bitweaver\BitBase;
 use Bitweaver\KernelTools;
 /**
- * @version $Header$
- * @package rss
- *
  * Copyright (c) 2004 bitweaver.org
  * Copyright (c) 2003 tikwiki.org
  * Copyright (c) 2002-2003, Luis Argerich, Garland Foster, Eduardo Polidor, et. al.
@@ -14,6 +11,9 @@ use Bitweaver\KernelTools;
  * Licensed under the GNU LESSER GENERAL PUBLIC LICENSE. See http://www.gnu.org/copyleft/lesser.html for details
  *
  * $Id$
+ *
+ * @version $Header$
+ * @package rss
  */
 
 /**

@@ -2,9 +2,10 @@
 namespace Bitweaver\Rss;
 
 /**
- * @package rss
  * An HtmlDescribable is an item within a feed that can have a description that may
  * include HTML markup.
+ *
+ * @package rss
  */
 class HtmlDescribable {
 	/**

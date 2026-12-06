@@ -2,7 +2,6 @@
 namespace Bitweaver\Rss;
 
 /**
- * @package rss
  * HtmlCreator is a FeedCreator that writes an HTML feed file to a specific
  * location, overriding the createFeed method of the parent FeedCreator.
  * The HTML produced can be included over http by scripting languages, or serve
@@ -10,6 +9,7 @@ namespace Bitweaver\Rss;
  * All output by this class is embedded in <div></div> tags to enable formatting
  * using CSS.
  *
+ * @package rss
  * @author Pascal Van Hecke
  * @since 1.7
  */
