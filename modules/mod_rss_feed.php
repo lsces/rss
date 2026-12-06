@@ -1,5 +1,8 @@
 <?php
 /**
+ * Shows the items of an RSS feed (parameter id), cached, optionally with shortened descriptions
+ * (desc_length).
+ *
  * @package rss
  * @subpackage modules
  */
