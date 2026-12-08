@@ -180,7 +180,7 @@ class FeedCreator extends HtmlDescribable {
 	 *
 	 */
 
-	 public $generator = "support@rdmcloud.uk";
+	 public $generator = "bitweaver";
 
 	/**
 	 * Any additional elements to include as an assiciated array. All $key => $value pairs
